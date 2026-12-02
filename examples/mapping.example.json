@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "id": "workspace",
+      "source": "./example-source/workspace",
+      "destination": "./example-copy/workspace"
+    },
+    {
+      "id": "save-backup",
+      "source": "./example-source/save-backup",
+      "destination": "./example-copy/save-backup"
+    }
+  ]
+}
